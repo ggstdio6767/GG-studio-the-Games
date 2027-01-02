@@ -7,6 +7,7 @@
 | 游戏 | 平台 | 文件 | 体积 |
 | --- | --- | --- | --- |
 | 蜂鸣协议（剧情战役 · 七章） | Windows | [honey-protocol.exe](../../releases/download/v1/honey-protocol.exe) | 100 MB |
+| 摸金行动（3D 摸金撤离） | Windows | [mojin-extraction.exe](../../releases/download/v1/mojin-extraction.exe) | 105 MB |
 | 霓虹冲刺 2（DEMO V0.2） | Windows | [neon-rush-2-v0.2.exe](../../releases/download/v1/neon-rush-2-v0.2.exe) | 102 MB |
 | NEON RUSH 3D 体验版 | Windows | [neon-rush-3d-demo.exe](../../releases/download/v1/neon-rush-3d-demo.exe) | 1.7 MB |
 | 勾勾的模组 | Windows | [ggmod-windows.exe](../../releases/download/v1/ggmod-windows.exe) | 233 MB |
